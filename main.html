@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornada Front-end - Praticando HTML e CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Jornada Front-end</h1>
+            <p class="header__subtitle">Praticando HTML e CSS na vida real</p>
+        </div>
+    </header>
+
+    <main class="main">
+      
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h2 class="hero__title">Transformando conhecimento em prática real</h2>
+                    <p class="hero__text">
+                        Este é meu espaço pessoal de evolução no desenvolvimento front-end. 
+                        Aqui registro cada passo da minha jornada, desde os fundamentos até 
+                        projetos mais complexos. Cada linha de código é um novo aprendizado.
+                    </p>
+                    <a href="https://www.linkedin.com/in/lucas-figueredo-oliveira" target="_blank" rel="noopener noreferrer" class="hero__button">Ver minha evolução</a>
+                </div>
+            </div>
+        </section>
+        <section class="learning-path">
+            <div class="container">
+                <h2 class="section__title">Trilha de Aprendizado</h2>
+                <div class="cards-grid">
+                    <article class="card card--active">
+                        <div class="card__header">
+                            <h3 class="card__title">HTML</h3>
+                            <span class="card__badge card__badge--active">Em andamento</span>
+                        </div>
+                        <p class="card__description">
+                            Estrutura semântica, acessibilidade e fundamentos da web. 
+                            Aprendendo a criar páginas bem estruturadas e organizadas.
+                        </p>
+                    </article>
+                    <article class="card card--active">
+                        <div class="card__header">
+                            <h3 class="card__title">CSS</h3>
+                            <span class="card__badge card__badge--active">Em andamento</span>
+                        </div>
+                        <p class="card__description">
+                            Estilização, layouts responsivos, Flexbox e Grid. 
+                            Tornando as páginas bonitas e funcionais em todos os dispositivos.
+                        </p>
+                    </article>
+                    <article class="card card--locked">
+                        <div class="card__header">
+                            <h3 class="card__title">JavaScript</h3>
+                            <span class="card__badge card__badge--locked">Em breve</span>
+                        </div>
+                        <p class="card__description">
+                            Interatividade, manipulação do DOM e lógica de programação. 
+                            Dando vida às páginas com comportamentos dinâmicos.
+                        </p>
+                    </article>
+                    <article class="card card--locked">
+                        <div class="card__header">
+                            <h3 class="card__title">React</h3>
+                            <span class="card__badge card__badge--locked">Em breve</span>
+                        </div>
+                        <p class="card__description">
+                            Componentes, hooks e desenvolvimento de aplicações modernas. 
+                            Criando interfaces de usuário escaláveis e reutilizáveis.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projetos">
+            <div class="container">
+                <h2 class="section__title">Projetos de Prática</h2>
+                <div class="projects-grid">
+                    <div class="project-card project-card--login">
+                        <div class="project-card__preview project-card__preview--login">
+                            <div class="preview-login">
+                                <div class="preview-login__box">
+                                    <span class="preview-login__title">Login</span>
+                                    <div class="preview-login__input"></div>
+                                    <div class="preview-login__input"></div>
+                                    <div class="preview-login__btn"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Tela de Login</h3>
+                            <p class="project-card__status">HTML + CSS</p>
+                        </div>
+                    </div>
+        
+                    <div class="project-card project-card--form">
+                        <div class="project-card__preview project-card__preview--form">
+                            <div class="preview-form">
+                                <span class="preview-form__title">Formulário de Contato</span>
+                                <div class="preview-form__field"></div>
+                                <div class="preview-form__field"></div>
+                                <div class="preview-form__field"></div>
+                                <div class="preview-form__textarea"></div>
+                                <div class="preview-form__btn"></div>
+                            </div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Formulário de Contato</h3>
+                            <p class="project-card__status">HTML + CSS</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card project-card--landing">
+                        <div class="project-card__preview project-card__preview--landing">
+                            <div class="preview-landing">
+                                <div class="preview-landing__nav">
+                                    <span class="preview-landing__logo">Aprenser</span>
+                                    <div class="preview-landing__menu"></div>
+                                </div>
+                                <div class="preview-landing__hero">
+                                    <div class="preview-landing__text">
+                                        <div class="preview-landing__line"></div>
+                                        <div class="preview-landing__line"></div>
+                                        <div class="preview-landing__btn"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Landing Page - Aprenser</h3>
+                            <p class="project-card__status">HTML + CSS</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card project-card--pricing">
+                        <div class="project-card__preview project-card__preview--pricing">
+                            <div class="preview-pricing">
+                                <span class="preview-pricing__title">ESCOLHA SEU PLANO</span>
+                                <div class="preview-pricing__cards">
+                                    <div class="preview-pricing__plan">
+                                        <div class="preview-pricing__price"></div>
+                                        <div class="preview-pricing__btn"></div>
+                                    </div>
+                                    <div class="preview-pricing__plan preview-pricing__plan--highlight">
+                                        <div class="preview-pricing__price"></div>
+                                        <div class="preview-pricing__btn"></div>
+                                    </div>
+                                    <div class="preview-pricing__plan">
+                                        <div class="preview-pricing__price"></div>
+                                        <div class="preview-pricing__btn"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Página de Planos</h3>
+                            <p class="project-card__status">HTML + CSS</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-card__preview project-card__preview--empty">
+                            <div class="project-card__number">05</div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Projeto 5</h3>
+                            <p class="project-card__status">Em construção</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-card__preview project-card__preview--empty">
+                            <div class="project-card__number">06</div>
+                        </div>
+                        <div class="project-card__info">
+                            <h3 class="project-card__title">Projeto 6</h3>
+                            <p class="project-card__status">Em construção</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="container">
+                <h2 class="section__title">Sobre Mim</h2>
+                <div class="about__content">
+                    <p class="about__text">
+                        Olá! Sou estudante de Engenharia de Software e estou mergulhando no 
+                        universo do desenvolvimento front-end. Acredito que a melhor forma de 
+                        aprender é praticando, e este projeto é a prova disso.
+                    </p>
+                    <p class="about__text">
+                        Cada seção deste site representa um passo na minha jornada de aprendizado. 
+                        Comecei com HTML, entendendo a importância de uma estrutura semântica bem 
+                        construída. Agora estou explorando CSS, descobrindo o poder de criar 
+                        interfaces bonitas e responsivas.
+                    </p>
+                    <p class="about__text">
+                        Meu objetivo é dominar as tecnologias front-end e, no futuro, criar 
+                        aplicações web incríveis que impactem positivamente a vida das pessoas. 
+                        Este é apenas o começo de uma longa e empolgante jornada!
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                Projeto de estudo em desenvolvimento front-end | HTML + CSS
+            </p>
+            <p class="footer__text">
+                2025 - Jornada Front-end
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
+
+<style>
